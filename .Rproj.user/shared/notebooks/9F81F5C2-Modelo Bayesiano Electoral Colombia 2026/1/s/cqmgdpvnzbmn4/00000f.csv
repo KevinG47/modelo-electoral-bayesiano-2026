@@ -1,0 +1,6 @@
+"0","# Carga de datos
+primera_vuelta <- read_excel(""../data/Bayesiana-base.xlsx"", sheet = 2)
+"
+"2","Error en utils::unzip(zip_path, list = TRUE): 
+  archivo zip 'C:\Users\InfoPersonal\OneDrive - Universidad Santo Tomás\Documentos\proyecto-electoral-bayesiano\data\Bayesiana-base.xlsx' no pueden ser cargadas
+"

@@ -1,0 +1,10 @@
+"0","primera_vuelta %>%
+  select(encuestadora, fecha_fin, cepeda_esc, espriella_esc, 
+         valencia_esc, fajardo_esc) %>%
+  print()
+"
+"1","[1m[33mError[39m in `select()`:[22m
+[33m![39m Can't select columns that don't exist.
+[31m✖[39m Column `cepeda_esc` doesn't exist.
+[90mRun `]8;;x-r-run:rlang::last_trace()rlang::last_trace()]8;;` to see where the error occurred.[39m
+"
